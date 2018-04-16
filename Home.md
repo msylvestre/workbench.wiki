@@ -1,5 +1,5 @@
 Welcome to the workbench wiki!
-
+```
 fuel@fuel-PC-mint ~/Code/peatio-workbench/app/barong $ git diff
 diff --git a/Dockerfile b/Dockerfile
 index d268ccf..44d8c8f 100644
@@ -35,3 +35,4 @@ index 5a10056..cbf6633 100755
  
    puts "\n=== Preparing assets ==="
    system! 'bin/rake yarn:install assets:precompile'
+```
